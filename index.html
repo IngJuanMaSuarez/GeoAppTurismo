@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoAppTurismo</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/maplibre-gl@^5.6.1/dist/maplibre-gl.js"></script>
+    <link href="https://unpkg.com/maplibre-gl@^5.6.1/dist/maplibre-gl.css" rel="stylesheet" />
+
+</head>
+<body>
+
+    <div class="contenedor-app">
+
+        <header>
+            <div class="barra-navegacion">
+                <input type="text" id="ingresarDatos" placeholder="Buscar ubicación...">
+                <button id="btnBuscar" class="btn btn-primario">Buscar</button>
+                <span id="visualizacion-distancia" class="visualizacion-distancia">Distancia: --km</span>
+                <button id="btnLimpiarRuta" class="btn btn-borde">Limpiar Ruta</button>
+            </div>
+        </header>
+
+        <div class="contenido">
+
+            <button id="btn-menu-hamburguesa" class="btn-menu-hamburguesa">
+                <img src="./assets/menu-hamburgesa.svg" alt="">
+            </button>
+
+            <sidebar id="sidebar">
+
+                <div class="contenedor-filtro-categorias">
+                    <select id="filtro-categorias">
+                        <option value="all">Todas las categorías</option>
+                        <option value="1">Ambiente y desarrollo sostenible</option>
+                        <option value="2">Comercio industria y turismo</option>
+                        <option value="3">Cultura y ocio</option>
+                        <option value="4">Deporte y recreacion</option>
+                        <option value="5">Educacion</option>
+                        <option value="6">Minas y energia</option>
+                        <option value="7">Salud y proteccion social</option>
+                        <option value="8">Seguridad y defensa</option>
+                        <option value="9">Transporte</option>
+                        <option value="10">Unidad administrativa</option>
+                        <option value="11">Vivienda, ciudad y territorio</option>
+                        <option value="12">Economia y finanzas</option>
+                        <option value="13">Funcion publica</option>
+                        <option value="14">Otro</option>
+                    </select>
+                </div>
+
+                <div class="encabezado-leyenda">
+                    <h3>Leyenda</h3>
+                </div>
+
+                <div id="cuerpo-leyenda" class="cuerpo-leyenda"></div>
+
+            </sidebar>
+
+            <div class="contenedor-mapa">
+                <div id="map"></div>
+
+                <div class="contenedor-favoritos">
+                    <button id="btn-favoritos" class="btn-favoritos">
+                        <img src="./assets/favoritos.svg" alt="">
+                    </button>
+                    <div id="lista-favoritos" class="lista-favoritos">
+                        <div class="contenido-favoritos">
+                            <p>No hay puntos guardados</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+    <script type="module" src="main.js"></script>
+
+</body>
+</html>

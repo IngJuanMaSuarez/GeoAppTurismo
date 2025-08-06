@@ -1,0 +1,7245 @@
+{
+  "type" : "FeatureCollection", 
+  "features" : [
+    {
+      "type" : "Feature", 
+      "id" : 203950, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1979359117101, 4.44805075451615
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 203950, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Calle 69", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135034, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1727771643329, 4.46095445192054
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135034, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada San Roque", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310359, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2018621971212, 4.42755318607418
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310359, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Zona Industrial", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 2, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310528, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2538317931814, 4.45173856356764
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310528, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Zona Industrial Chapetón", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134679, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2735478322128, 4.46350578301353
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134679, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Corazon", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204113, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2351489283652, 4.43854864559526
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204113, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Carrera 2", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310499, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2589957245209, 4.44778549673374
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310499, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Santa Teresa", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234166, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1687054836905, 4.51246884546758
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234166, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda China Alta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204096, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2681743937707, 4.40894974080659
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204096, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Variante A Armenia", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234072, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.248905794442, 4.45824955107109
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234072, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda La Coqueta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310476, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2421632611293, 4.44384801410316
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310476, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Gobernación", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324119, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1283633882526, 4.41939420968145
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324119, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Aeropuerto Perales", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234120, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2915053758427, 4.48640006677295
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234120, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda La Maria", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 254750, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2022071721118, 4.43804319845574
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 254750, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Cabecera Municipal  Ibagué", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 6, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134919, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1993184069125, 4.44530444607268
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134919, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Guabinal", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135028, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2028421510326, 4.50110555217058
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135028, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Florida", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238603, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.154928835037, 4.4509524298123
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238603, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio San Tropel", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 159124, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1407561412069, 4.52072641105872
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 159124, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Chumba", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134687, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2185235693482, 4.42378724824795
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134687, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Volcan", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 198131, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.278856742415, 4.40801852982609
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 198131, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Tigrera", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310267, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1725442788987, 4.41219303673188
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310267, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Liceo Infantil La Salle", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 200492, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2152142036252, 4.46018627975332
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 200492, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada San Antonio", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310419, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2021680186436, 4.43578087294061
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310419, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Invias", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238537, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1454967581896, 4.40881302567861
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238537, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio Las Americas", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 257607, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2916542798775, 4.49907736913472
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 257607, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Invasión Bella Isla de Llanitos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 6, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134716, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2041683195261, 4.43167811315151
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134716, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Zanja del Hato", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384840, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1684731014181, 4.43987360019659
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384840, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "El Topacio", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 311009, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.179578462147, 4.52492095914332
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 311009, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "China Alta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135137, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2224856436264, 4.52595023816947
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135137, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Floresta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 159118, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1278841547143, 4.46853092383767
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 159118, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Saladito", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310276, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2642727015058, 4.41347542149551
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310276, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "El Boquerón", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135214, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2714901802773, 4.44087935669513
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135214, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Cristalina", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324170, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1318253511902, 4.43393672149649
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324170, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hacienda La Argentina", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135165, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1285811944472, 4.45726111684019
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135165, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Río Alvarado", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 211593, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.217432076409, 4.50853324457092
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 211593, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Loma La Florida", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238580, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1595511160279, 4.4367692091001
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238580, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio Protecho", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310674, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1714127756684, 4.478248395853
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310674, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "La Palmilla", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135157, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.18292891076, 4.44563297570111
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135157, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Las Panelas", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 233966, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2672064529859, 4.38892956770568
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 233966, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda El Cural", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324262, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1283186249502, 4.46641191445934
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324262, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Ladrillera Roma", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310339, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2082784312665, 4.42499756240449
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310339, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Planta de Generación Electrotolima", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310488, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2431307197883, 4.44484640202574
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310488, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Plaza de Bolívar", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310439, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1879388399241, 4.43831973644898
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310439, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Éxito", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310482, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2276346199307, 4.44451375530504
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310482, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hospital Antituberculoso", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 7, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310290, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1737073441016, 4.41543661442912
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310290, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Bocacyo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310731, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2454505556659, 4.48806859007581
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310731, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "La Cascada", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134710, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.255174235306, 4.51980838584786
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134710, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Estrella", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310141, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2781062303869, 4.38715999858831
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310141, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "El Cural", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310525, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.185812193041, 4.45048225998725
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310525, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Urbanización Cañaveral", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 218889, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.196299865217, 4.40858665266817
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 218889, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Loma Gorda de Potreritos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 203947, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2334472138454, 4.43766355270545
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 203947, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Calle 20 (Autopista Sur)", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310671, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1656498768311, 4.47799853794744
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310671, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Chembe", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238523, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1575883055704, 4.40277036507237
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238523, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio Reserva Del Campestre", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134845, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1853829663418, 4.41525393184333
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134845, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Madroñal", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134722, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1798309496105, 4.41382093515499
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134722, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Rodeo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234069, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2233273180613, 4.46173469325463
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234069, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Los Pijaos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310402, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2199551290533, 4.43338651258935
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310402, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hospital Departamental Federico Lleras Acosta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 7, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134922, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1722342143453, 4.46606622561976
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134922, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Paujil", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234123, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2605054503345, 4.48812974604616
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234123, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda La Platica", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 200495, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1525140815578, 4.45715968091088
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 200495, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Chembe", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384866, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1831863684417, 4.38424728824132
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384866, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Santa Inés", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310462, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2374460820799, 4.44129683456029
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310462, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Iglesia San Roque", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 4, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324379, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1231166790195, 4.49813429267302
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324379, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Ecuador", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384837, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1739843586612, 4.43887260349171
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384837, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Liliana Jaramillo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134762, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2584391521708, 4.43514257525971
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134762, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Los Sapos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134713, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2434580974661, 4.42661435107359
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134713, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Arenosa", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135211, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2822228998803, 4.40417766699609
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135211, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Alvarez", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 152074, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1555650026583, 4.39676302465901
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 152074, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Honda", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310465, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1954475287346, 4.4414502501633
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310465, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Jordán", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 233963, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1958066816401, 4.38711883201347
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 233963, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Potrero Grande", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310442, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2354945732334, 4.43901808688002
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310442, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Parque Andrés López de Galarza", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384863, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2533665858501, 4.40289362818899
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384863, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "La Florida", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135168, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1988745426099, 4.42996377276733
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135168, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Agua Sucia", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 257604, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1659298951746, 4.47606668236135
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 257604, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Chembe", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 6, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384843, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2399059836725, 4.43528797313499
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384843, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Puesto de Salud Yuldaima", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 7, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135254, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1714606116743, 4.50115343169131
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135254, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Santa Rosa", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134899, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2487496724209, 4.44435578587101
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134899, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Piedecuesta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 203953, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2351252490295, 4.43784049497539
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 203953, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "AVENIDA 19", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238534, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1556428963471, 4.40742805800148
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238534, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio Ciudadela Comfenalco", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324257, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.14833460723, 4.46568357870714
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324257, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hacienda El Palmar", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234024, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2635061032264, 4.42415961796903
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234024, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Cural", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310766, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2881757700061, 4.49271107394706
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310766, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Llanitos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 203948, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2320514109451, 4.43709014050672
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 203948, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Avenida San Pedro Alejandrino", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234141, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2347054264739, 4.49797950019521
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234141, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda La Cascada", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204094, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1549505766061, 4.44589700704084
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204094, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Variante A Armenia", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234181, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2288051669824, 4.52459950346972
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234181, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Tesorito", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310365, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2068151923395, 4.42784898030044
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310365, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Fiscalía", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134923, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1480520780095, 4.45207585421933
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134923, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Paujil", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234087, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2620056761385, 4.46596970699986
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234087, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Chapetón", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310511, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1893250154761, 4.44951254872288
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310511, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Rincón del Vergel", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324082, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1529023794272, 4.40576759363701
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324082, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Cárcel de Picaleña", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135126, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2593125169502, 4.39210609171127
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135126, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Santo Domingo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135132, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2471886507911, 4.385811460991
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135132, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada del Oso", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135026, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2122363362735, 4.40819016035937
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135026, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Salto", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310457, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2062286202056, 4.44087335966806
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310457, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Mercacentro", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134831, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2653808589663, 4.45227758933841
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134831, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Cay", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 233984, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1716066346182, 4.39909861347339
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 233984, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Altodel Combeima", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 159228, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1531128536647, 4.51579728270889
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 159228, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Cocare", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134685, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2568095817234, 4.42954750770311
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134685, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Esmeralda", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 200490, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2084829510158, 4.49957735577817
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 200490, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Ambalá", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134714, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2280275430016, 4.41080684468281
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134714, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada San Agustín", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204626, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1306617933726, 4.38943971385522
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204626, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Pista de Aterrizaje", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 10, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384838, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1792348838486, 4.43891796604739
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384838, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Escuela El Jardín", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234127, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2867546139325, 4.49106666006903
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234127, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Caserío Llanitos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 254759, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2917746370096, 4.4991087368652
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 254759, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Invasión Bella Isla de Llanitos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324434, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1297219637649, 4.5117001384151
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324434, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hacienda La María", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135120, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2723456156639, 4.4199419709853
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135120, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "QuebradaEl Salero", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310400, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.198947253861, 4.43311867945312
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310400, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Oficina Tránsito Municipal", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324291, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1405182577271, 4.47340988953002
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324291, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "La Esperanza", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134994, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2833153517211, 4.43130283183364
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134994, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Cural", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 159116, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1327189864258, 4.48782593730277
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 159116, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Morena", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310915, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2908897782411, 4.51270064560764
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310915, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "El Retiro", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134708, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2759233949803, 4.50254655182565
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134708, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Despensa", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234015, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2038063478233, 4.41757898583834
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234015, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Martinica Baja", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238592, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1485474896878, 4.44550950199325
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238592, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio La Ceiba Sur", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310686, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2850669516689, 4.48018611574166
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310686, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "La Platica", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204097, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2626519019923, 4.41545246628494
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204097, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Variante A Armenia", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135255, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1542502742535, 4.46803494570021
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135255, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Santa Rosa", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234052, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2810058353117, 4.44512985238286
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234052, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda El Gallo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134765, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2578804876075, 4.46624579064292
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134765, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Victoria", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310331, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1855823522674, 4.42347610043932
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310331, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Cocacola", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204111, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1921149727575, 4.44181258715025
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204111, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Carrera 9", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134900, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2451899394568, 4.39400860660261
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134900, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Volcana", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384846, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1778973896382, 4.44776165014436
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384846, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Centro de Salud La Gaviota", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 7, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234107, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1776057964711, 4.47939886106612
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234107, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda La Palmilla", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 203954, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2028544526229, 4.43578924375498
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 203954, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Calle 60", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238535, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1582992058194, 4.40757651283477
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238535, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Sector Nuevo Horizonte", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 13, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324111, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.149321523695, 4.41644934390947
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324111, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hacienda Santa Rita", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135006, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2531491312278, 4.50168906027114
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135006, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Santa Lucía", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 159302, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1280644550736, 4.52130964191972
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 159302, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Veta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135249, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1853980483495, 4.3940839369165
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135249, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Zanja Honda", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310337, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1631669792401, 4.42421389624805
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310337, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hacienda Santa Cruz", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238598, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1489699588114, 4.44916964272392
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238598, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio Oviedo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384849, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.282837829671, 4.4301749132129
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384849, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Institución Educativa El Cural", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135223, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2574970886798, 4.41970263938345
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135223, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Salerito", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 256480, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1960581541463, 4.43301417285766
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 256480, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Cabecera Municipal  Ibagué", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 6, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310477, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2441898067263, 4.4438639231989
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310477, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Seminario Mayor", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 203951, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1966491552782, 4.43732251153357
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 203951, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Calle 69", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204114, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2476529021415, 4.44962552880201
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204114, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Carrera 5", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 211591, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.211692470384, 4.49802083613191
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 211591, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Loma Paramillo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234044, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2534059839016, 4.43857954914253
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234044, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Santa Teresa", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310354, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2134651243131, 4.42684357023851
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310354, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Jardín Botánico", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238604, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1482191380852, 4.45124749973254
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238604, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio Los Musicos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 200493, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2049558488738, 4.44803963456583
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 200493, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada San Antonio", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 257599, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2905138229906, 4.40023653553023
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 257599, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Coello-Cocora", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 6, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310554, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2545031936406, 4.45806311645788
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310554, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Chapetón", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134828, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2264746235507, 4.405233182949
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134828, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Aguafría", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135169, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1536328891126, 4.43996967277961
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135169, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Agua Sucia", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310606, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2597860959175, 4.46785972991231
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310606, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "El Corazón", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134682, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2493936299666, 4.51995588984684
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134682, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Platica", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 233981, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2304064649909, 4.39828921265206
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 233981, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda La Florida Alta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134931, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1769205613358, 4.44430231997795
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134931, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Tusa", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135029, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1843853871497, 4.52045958276723
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135029, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Florida", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 144698, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1733515292887, 4.41612708596359
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 144698, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Doima", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310775, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1605963422928, 4.49405937402324
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310775, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hacienda Altamira", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238681, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1466057638996, 4.49227856967711
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238681, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Carrizales", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384861, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2904638504747, 4.40021962117394
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384861, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Puesto Salud de Coello Cocora", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 7, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 233961, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2311065769547, 4.38704919282022
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 233961, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda El Tejar", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310491, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2440947467782, 4.44548796898435
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310491, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Alcaldía", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135215, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2589874691748, 4.45022894651254
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135215, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Cristalina", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134717, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1597655283377, 4.4413665380759
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134717, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Zanja del Hato", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135209, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2873451645249, 4.47905329183113
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135209, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Samú (Corazón)", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135166, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2428373118312, 4.46499047502692
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135166, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Río Chipalo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 159142, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1468559362928, 4.52101319797119
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 159142, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Perdiz", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384835, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2554845688129, 4.47862013505755
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384835, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Mirasol", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 198363, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1676969287082, 4.4546026619708
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 198363, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Obando", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135140, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2494304669927, 4.39267855549491
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135140, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Montaña", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134768, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2470808729059, 4.45048000608368
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134768, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Pioja", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 360155, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1330489638183, 4.39315100699916
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 360155, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Bienestar Familiar", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310391, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1858987331061, 4.43186658386159
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310391, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Makro", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 213491, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1175811967576, 4.52018720590461
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 213491, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Cuchilla El Mirador", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135146, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2405116486003, 4.39686689076897
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135146, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Congal", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310440, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1984880536242, 4.43901222049297
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310440, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Multicentro Carrefurt", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310434, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1939355803841, 4.43755385969334
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310434, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Jordán", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134711, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2892481645413, 4.51726002097208
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134711, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Estrella", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204108, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.22612976158, 4.44284337397171
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204108, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Carrera 9", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310483, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2314515786447, 4.44463752495463
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310483, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Ingeominas", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135252, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2384607294286, 4.39441243910372
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135252, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Guadual", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 254762, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2792809788407, 4.41776864693372
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 254762, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Los Túneles", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135224, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2755943377873, 4.4319572879293
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135224, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Los Granates", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 200488, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2266670155427, 4.49254865437977
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 200488, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Cumbre", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 257594, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2867158153527, 4.49063522344129
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 257594, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Llanitos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 6, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234139, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1677056440301, 4.49725879953049
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234139, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Chembe", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 233999, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2355063525008, 4.4078692890486
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 233999, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Florida Baja", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384804, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2801499760455, 4.51986179803082
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384804, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "El Restaurante", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310695, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2602066253183, 4.48189294176703
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310695, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Cay Alta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134723, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1499382352123, 4.39066691348718
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134723, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Rodeo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 203946, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2596384396852, 4.41605618008096
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 203946, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Calle 20 (Autopista Sur)", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234070, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2343058473537, 4.45739939740148
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234070, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Alaska", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204115, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2095584232036, 4.4317489001103
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204115, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Carrera 5", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134769, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2194934009245, 4.44701249804999
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134769, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Pioja", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234093, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2560056338613, 4.47177965862256
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234093, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Cayparte  Baja", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135218, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2520549159163, 4.46276567959896
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135218, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Lavapatas", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 200494, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1823234530609, 4.49409220676017
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 200494, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Chembe", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134886, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2865496032128, 4.43725478233197
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134886, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Guayabal", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238607, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1210393872848, 4.45260410886916
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238607, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Corregimiento El Salado", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 9, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134829, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2379845832385, 4.42425469845502
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134829, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Aguafría", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134683, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2861262264722, 4.48874616131179
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134683, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Platica", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234179, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2923049913107, 4.52291016858664
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234179, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda El Retiro", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310206, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.173425459477, 4.39918621309201
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310206, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hidroeléctica Mirolindo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 257605, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2685718834251, 4.41364640517866
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 257605, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Los Túneles", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 6, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134763, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2465211813856, 4.43449173833784
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134763, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Los Sapos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135024, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2256535557471, 4.40574107994594
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135024, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Cural", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204246, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2493385364842, 4.4480917368452
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204246, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Carrera 9", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310515, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2230773110787, 4.44988401148438
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310515, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Jardín Botánico San Jorge", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384864, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1655141988248, 4.40537458068957
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384864, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Colegio Andino", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135167, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1549407358454, 4.44151194237756
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135167, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Río Chipalo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135161, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.175769226893, 4.52903687871663
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135161, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Palmera", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135210, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2684619708785, 4.39505572265893
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135210, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Alvarez", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310249, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2268567035213, 4.40476947735443
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310249, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "La Martinica", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310349, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2136014712774, 4.42741860742521
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310349, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Universidad del Tolima", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134898, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2691997342636, 4.43939035647735
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134898, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Piedecuesta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134720, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.221823008195, 4.50442155579488
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134720, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Cristalina", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135147, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2028873802863, 4.38625543404478
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135147, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Congal", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384844, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1867700899074, 4.44921520612955
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384844, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Institución Educativa Hermann Gmeiner", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204109, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2042743360753, 4.44122417764514
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204109, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Carrera 9", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134712, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2593018086443, 4.4380596372287
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134712, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Arenosa", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310635, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.162575958731, 4.47175456479064
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310635, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hacienda Sta. Rosa", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310186, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2550743699082, 4.39552031366097
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310186, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "El Tejar", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134906, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2323082623985, 4.47234969019391
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134906, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Cucal", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310386, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2192147729751, 4.43054262558545
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310386, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Estadio Manuel Murrillo Toro", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310360, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2297329400705, 4.42760782114074
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310360, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Parque Empresarial Las Brisas", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135012, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2378488870869, 4.44344994344485
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135012, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Sillón", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 203949, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2169162273868, 4.42986871845418
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 203949, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Avenida San Pedro Alejandrino", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134680, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2856149308056, 4.43844506306276
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134680, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Calera", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135035, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1649746601132, 4.45116186666843
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135035, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada San Roque", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310197, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2715541597556, 4.39834061775605
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310197, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "San Francisco de Asis", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234096, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1660791453417, 4.47558917914809
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234096, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Caserío Chembe", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310498, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2425013732297, 4.44720146571938
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310498, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Parque Centenario", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 233996, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2019064676246, 4.40637894054034
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 233996, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Potrerito", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310569, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2012384426059, 4.4604084824633
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310569, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Colombia Telecomunicaciones", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134918, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2105148177115, 4.44206063030397
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134918, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Guabinal", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 159526, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1181824841276, 4.42357979324547
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 159526, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada San Javier", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324369, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1326281489429, 4.49499148359032
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324369, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "El Colegio", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234136, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2480054146377, 4.49514963245335
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234136, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Caypunete Alta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134826, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2504729418709, 4.3935673230723
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134826, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Tejar", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135121, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2906991240402, 4.40182113626712
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135121, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "QuebradaEl Salero", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 200485, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2304130021185, 4.44919629133546
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 200485, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Anoón", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 200491, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.193272671062, 4.44528246449829
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 200491, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Ambalá", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 198132, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2632812022788, 4.42255203659131
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 198132, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Zanjón Santa Rita", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134686, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2257121522252, 4.40857189949189
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134686, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Volcan", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135127, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2582680886508, 4.40172309051844
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135127, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Santo Domingo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310312, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1760833778295, 4.41967386506093
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310312, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hacienda Santa Rita", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 40826, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1689449852012, 4.44453481643349
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 40826, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Río Chipalo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 254760, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2866766415425, 4.47910669021956
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 254760, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Tres Esquinas", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310395, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2856849569285, 4.4320601766462
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310395, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "La Tigrera", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134995, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2918997473801, 4.40736894004014
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134995, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Cural", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135164, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1744598001873, 4.45033442122827
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135164, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Río Alvarado", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234110, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2672055053308, 4.48093979826237
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234110, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Tres Esquinas", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204112, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2464270882239, 4.44629015611857
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204112, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Carrera 2", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134766, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2354248545722, 4.47743401883337
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134766, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Aurora", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384841, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2340215146843, 4.44051752703247
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384841, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Clínica Casa De Niño", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 7, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234102, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2298056606625, 4.47681939777831
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234102, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda La Victoria", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234153, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2767052192087, 4.50562996058285
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234153, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Pastales", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134760, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2632269396866, 4.39147270302533
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134760, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Gallinazo o Morrochusco", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384847, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1802459205225, 4.44236014551999
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384847, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Puesto de Salud Comfenalco", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 7, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134709, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2880363593697, 4.49075238870134
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134709, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Despensa", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135250, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2219974977532, 4.3838341710905
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135250, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Potrero Grande", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310384, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2305258739758, 4.43024747558375
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310384, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Plaza de Ferias", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 247018, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.191734356045, 4.48573236444428
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 247018, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Bellavista", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135130, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2535848371572, 4.3916383129913
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135130, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Norida", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 203952, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2336076616924, 4.44226607152827
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 203952, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "AVENIDA 19", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310501, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2297880660555, 4.44782159069915
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310501, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Inem Manuel Murillo Toro", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204616, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1344878629348, 4.42347103169163
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204616, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Pista de Aterrizaje", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 10, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310244, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2120955350201, 4.40785310476578
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310244, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Bellavista", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310576, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1867847743841, 4.46197430061764
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310576, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Bellavista", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238599, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1561718241316, 4.44939681823291
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238599, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio San Pablo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310221, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1605682235908, 4.40318054501769
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310221, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Club Campestre", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234137, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2767053150295, 4.49641993652903
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234137, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Llanitos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135013, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2199562348154, 4.42550742069024
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135013, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Sillón", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310524, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.200156278888, 4.45068027761402
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310524, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Coruniversitaria", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324069, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1541167130226, 4.40197020776186
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324069, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Sede Social Comfenalco", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134844, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2085231992107, 4.41141095560112
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134844, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Madroñal", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310570, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2225051499777, 4.46042008021289
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310570, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hacienda Calambeo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134721, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2114301361858, 4.48270436697806
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134721, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Cristalina", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234068, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2802057153051, 4.45694987425878
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234068, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Astilleros", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134827, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2322268142603, 4.42455305103258
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134827, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Tejar", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 198133, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2559981029063, 4.42883115140945
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 198133, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Zanjón Santa Rita", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324075, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1459372023989, 4.40329054307996
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324075, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Casa de la Moneda", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234085, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2798056334443, 4.46495989017998
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234085, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda El Corazón", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 198124, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2614879239661, 4.38574107012361
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 198124, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada del Convenio", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310355, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1745859131765, 4.42688383287369
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310355, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Compañía Nacional de Chocolates", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384865, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.163017527195, 4.40775458688603
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384865, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Bello Horizonte", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 159132, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1362883878369, 4.44621447314243
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 159132, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Ceiba", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135222, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2747277907528, 4.42664811407054
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135222, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Salerito", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134681, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2687570534804, 4.4558828359772
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134681, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Calera", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134930, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2019469375796, 4.47560252029776
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134930, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Tusa", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 213496, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1425556643447, 4.52525330870948
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 213496, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Alto de Paramillo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 233962, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2825064278699, 4.38710972084749
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 233962, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda San Francisco", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134761, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2760946731128, 4.40960181439656
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134761, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Gallinazo o Morrochusco", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310229, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1643724166046, 4.40364459707955
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310229, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Condominio Remansos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384862, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2901681929349, 4.40017744543338
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384862, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Institución Educativa Antonio Nariño", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234011, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1850064294895, 4.41525878800869
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234011, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Cañadas Potreritos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324101, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.118357737332, 4.41201069561112
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324101, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hacienda La Pradera", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 257603, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2602668727435, 4.46428080223433
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 257603, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "El Cay", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 6, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324195, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1349263717779, 4.44493911685407
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324195, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hacienda Gualanday", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310421, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2034320927105, 4.43613635455856
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310421, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Instituto Colombiano Seguros Sociales", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384836, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1679376489576, 4.44728796576744
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384836, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Sede Social Rápido Tolima", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310447, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2192775754036, 4.4396641376948
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310447, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Colegio San Simón", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 198362, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1695668072073, 4.46187228976151
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 198362, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Obando", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238519, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1446791832017, 4.40041050006785
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238519, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio Picaleña", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134767, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2356924361216, 4.46223732690485
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134767, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Aurora", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 152116, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1260303731228, 4.39266370705803
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 152116, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Guacarí", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310427, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2353059358156, 4.43711371290098
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310427, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Terminal de Transportes La Estación", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384842, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2443689099275, 4.43121985000029
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384842, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Centro Medico Sur Occidente", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 7, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310341, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1875526989931, 4.42517890183115
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310341, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Casa Toro", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310676, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2101655087245, 4.47769647538572
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310676, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Chembe", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324350, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1411437642074, 4.48893478040944
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324350, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Carrizales", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310335, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2500366983943, 4.42373790586881
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310335, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Batallón Jaime Rook", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 8, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234005, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2166063546348, 4.41317910759358
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234005, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Martinica Alta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384848, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1869473646351, 4.42201385877985
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384848, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Mirolindo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 254761, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2591641232956, 4.46557350584256
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 254761, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "El Cay", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 9, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135248, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2195556431253, 4.40668620699096
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135248, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Zanja Honda", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310550, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2258860262581, 4.45676478560256
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310550, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Mi Botecito", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310527, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2440701057061, 4.45166106564324
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310527, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Parque Belén", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 42524, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1285926274144, 4.4572380852608
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 42524, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Río Alvarado", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234042, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2698059461643, 4.43756971664073
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234042, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda Pie De Cuesta", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324041, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1463622042531, 4.39550481793709
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324041, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Los Cámbulos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204095, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2523754224102, 4.45362192101669
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204095, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Variante A Armenia", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 234071, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1583060779153, 4.45793861240111
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 234071, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda El Jaguo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324287, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1157302356323, 4.47250846664932
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324287, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "La Helena", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324227, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1272788883407, 4.45308664747676
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324227, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "El Jordan", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 159229, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1269978498966, 4.45822077945336
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 159229, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Cocare", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135219, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2521745782889, 4.45258418489478
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135219, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Lavapatas", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310458, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1862478238242, 4.44095209697732
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310458, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Colombia Telecomunicaciones", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134830, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2248663365184, 4.51157091588086
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134830, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Cay", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310364, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1854821993676, 4.42830624313768
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310364, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Polideportivo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238602, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.15047849057, 4.45062973662816
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238602, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio Palo Grande", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238608, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1349698680723, 4.45298294564144
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238608, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio Chico", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310510, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2335386454735, 4.44875724486861
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310510, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Universidad Antonio Nariño", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135027, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1836098182575, 4.41292693409594
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135027, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada El Salto", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 198130, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.280188381281, 4.43571745462513
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 198130, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Tigrera", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134684, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2743496084233, 4.42861029155486
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134684, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Esmeralda", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135225, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2531097423076, 4.42598906678796
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135225, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Los Granates", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310410, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2344905713832, 4.43415707017246
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310410, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Fábrica de Licores de Tolima", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 200489, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2113874988766, 4.476688360945
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 200489, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Cumbre", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324181, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.115502144731, 4.44017764128954
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324181, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Pista de Aterrizaje", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204247, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1258667311623, 4.45696009776049
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204247, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Carrera 9", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 257606, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2862042973709, 4.47788293090687
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 257606, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Tres Esquinas", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 6, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238516, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1424236207691, 4.39675576653185
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238516, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio San Martin", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384839, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1795138755598, 4.43641120722775
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384839, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Escuela Tulio Varón", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204625, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1172975214556, 4.44152397897849
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204625, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Pista de Aterrizaje", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 10, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134764, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2389885119447, 4.47026900084102
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134764, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Victoria", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134715, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2272942318795, 4.4236779840716
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134715, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada San Agustín", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 152076, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1266300890234, 4.41455148202856
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 152076, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Río Opía", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 233988, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2901714574389, 4.40027746592739
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 233988, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Corregimiento Coello Cocora", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 9, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310375, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.223992354579, 4.42938066402318
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310375, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Cementerio San Bonifacio", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 7, 
+        "NGSubcateg" : 6, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135162, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1839830515709, 4.50663314619863
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135162, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Guarumal", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 233965, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1689067520306, 4.38826856134987
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 233965, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda El Totumo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 254260, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1712994381664, 4.50720621959232
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 254260, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Vereda La Belleza", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 14, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310295, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2576964616337, 4.41710842922164
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310295, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "El Diviso", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134993, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.289266933817, 4.40043602958524
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134993, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Río Cocora", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 238522, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1490720696384, 4.4023439607155
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 238522, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Barrio Los Tunjos", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 10, 
+        "NGSubcateg" : 12, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 204110, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1978984434329, 4.44214369211907
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 204110, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Carrera 9", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135256, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1617166843501, 4.52036871089954
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135256, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Palma", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 134901, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2413796381027, 4.42345994591987
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 134901, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada La Volcana", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135156, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1874062200932, 4.48759221246708
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135156, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Las Panelas", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 310487, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2411386876704, 4.44480292297486
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 310487, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Plaza Murillo Toro", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 3, 
+        "NGSubcateg" : 3, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 135007, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2446658864831, 4.48881943567307
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 135007, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Quebrada Santa Lucía", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 1, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 203955, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.2066385656679, 4.44703440081446
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 203955, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Calle 60", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 9, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 384845, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1905043516477, 4.45084727874831
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 384845, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Colegio San Bonifacio", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 5, 
+        "NGSubcateg" : 1, 
+        "NGEstado" : 1
+      }
+    }, 
+    {
+      "type" : "Feature", 
+      "id" : 324304, 
+      "geometry" : 
+      {
+        "type" : "Point", 
+        "coordinates" : [
+          -75.1577602249273, 4.47766985383181
+        ]
+      }, 
+      "properties" : {
+        "OBJECTID" : 324304, 
+        "NGIdentif" : null, 
+        "NGNPrincip" : "Hacienda Jaguo", 
+        "NGNAlterno" : "Sin información", 
+        "NGCategori" : 11, 
+        "NGSubcateg" : 7, 
+        "NGEstado" : 1
+      }
+    }
+  ]
+}
